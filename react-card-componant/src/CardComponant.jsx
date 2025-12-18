@@ -1,11 +1,11 @@
-function CardComponant() {
+function CardComponant({ name, info, imgUrl }) {
   return (
     <>
       <div className="card">
-        <img src="" alt="Image card" />
+        <img src={imgUrl} alt="Image card" className="card-image" />
         <div className="card-contant">
-          <p className="user-name">Pavle Kraljic</p>
-          <p className="info">Professional basketball player, loves to code</p>
+          <p className="user-name">{name}</p>
+          <p className="info">{info}</p>
         </div>
       </div>
     </>
