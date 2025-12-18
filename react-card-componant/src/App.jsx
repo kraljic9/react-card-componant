@@ -1,7 +1,12 @@
 import "./App.css";
+import CardComponant from "./CardComponant";
 
 function App() {
-  return <></>;
+  return (
+    <>
+      <CardComponant />
+    </>
+  );
 }
 
 export default App;
