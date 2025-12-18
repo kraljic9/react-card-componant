@@ -23,7 +23,7 @@ function App() {
       />
       <CardComponant
         name="Patrick Star"
-        info="Loves Basketball and tacos"
+        info="Loves watching tv and eating burgers"
         imgUrl="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0zfIxfpUGDahS4Ikh6JZzpw4FGhBw_N0m5A&s"
       />
     </>
